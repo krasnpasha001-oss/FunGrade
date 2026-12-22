@@ -133,7 +133,7 @@ module.exports=function createStars({db,catalog,tx,log,fail,origin,config,callAp
    return;
   }
   if(typeof msg.text==='string'&&/^\/(?:start|terms|paysupport)(?:@\w+)?(?:\s|$)/.test(msg.text)&&msg.chat?.id){
-   await api('sendMessage',{chat_id:msg.chat.id,text:'FunGrade: '+origin+'/#collectibles\nВиртуальные FC и коллекционные предметы за Stars. FC и выигрыши не выводятся и не передаются, в том числе в другие игры. Поддержка и вопросы возврата: @pashkoboss. Обратного обмена нет. Спорные платежи разбирает поддержка.'});
+   await api('sendMessage',{chat_id:msg.chat.id,text:'FunGrade: '+origin+'/#collectibles\n.'});
   }
  }
  async function revoke(uid,targetId,id,reason){
